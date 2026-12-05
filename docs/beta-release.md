@@ -27,7 +27,24 @@ Python 3.11, 3.12, or 3.13 is required (`>=3.11,<3.14`); the full suite
 passes on all three, and the CI workflow runs it on each. Nothing else is
 needed for the offline and public-data workflow.
 
+### From the GitHub pre-release (no checkout needed)
+
+Example: https://github.com/polymathuniversata/meanbb/releases/tag/0.1.0b1
+
+```powershell
+python -m venv .venv-beta
+.\.venv-beta\Scripts\Activate.ps1
+python -m pip install https://github.com/polymathuniversata/meanbb/releases/download/0.1.0b1/meanbb-0.1.0b1-py3-none-any.whl
+meanbb --version
+```
+
+This path needs no repository checkout and no PyPI publication, so it works
+while the CI workflow is still blocked. Use the tag `0.1.0b1` in the URL to pin
+the beta; the matching `.tar.gz` is attached to the same release.
+
 ### From the wheel
+
+If you already have the download or the build output, install the file directly:
 
 ```powershell
 python -m venv .venv-beta

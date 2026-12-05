@@ -21,6 +21,16 @@ python -m pip install dist\meanbb-0.1.0b1-py3-none-any.whl
 meanbb --version
 ```
 
+Testers without a checkout can install the published beta wheel directly from
+the GitHub pre-release:
+
+```powershell
+python -m venv .venv-beta
+.\.venv-beta\Scripts\Activate.ps1
+python -m pip install https://github.com/polymathuniversata/meanbb/releases/download/0.1.0b1/meanbb-0.1.0b1-py3-none-any.whl
+meanbb --version
+```
+
 Testers should follow [docs/beta-release.md](docs/beta-release.md) for the
 install options, the ten-minute smoke test, known limitations, and what to
 report. `0.1.0b1` is a pre-release: install the wheel file directly or use
