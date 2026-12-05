@@ -9,3 +9,11 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Provider data and generated reports (local research output, not source)
+/bars_*.csv
+/ticks_*.csv
+/audit_*.json
+/report_*.json
+/spread_*.json
+/validation_*.json
